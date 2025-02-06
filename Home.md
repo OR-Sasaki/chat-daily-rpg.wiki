@@ -1,1 +1,3 @@
-Welcome to the chat-daily-rpg wiki!
+## 画像は `app/assets/images` に配置する
+このプロジェクトでは動的に画像を変更することがほとんどないため、アセットパイプラインに乗せブラウザにキャッシュさせる
+画像の反映には `make assets_build` を忘れないこと
